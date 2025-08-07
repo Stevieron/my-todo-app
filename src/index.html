@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main
+      class="w-[70%] mt-[7%] rounded-md h-auto mx-auto px-10 py-6 space-y-12 bg-black text-center text-white"
+    >
+      <header class="text-center">
+        <h1 class="text-3xl md:text-4xl font-bold text-[#00df9a]">
+          My Todo List
+        </h1>
+      </header>
+      <article class="pt-12">
+        <form
+          id="form"
+          class="w-full flex flex-col justify-center items-center gap-3 md:flex-row md:justify-between"
+        >
+          <input
+            id="toDoInput"
+            type="text"
+            required
+            placeholder="Type your tasks"
+            class="w-full rounded-md outline-none bg-white p-2 px-4 text-black md:flex-3/4"
+          />
+          <button
+            type="submit"
+            class="p-2 px-3 bg-[#00df9a] rounded-md text-black font-bold cursor-pointer"
+          >
+            Add Item
+          </button>
+        </form>
+      </article>
+      <section
+        id="todoList"
+        class="flex flex-col gap-3 flex-wrap justify-center md:flex-row md:justify-center"
+      ></section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
