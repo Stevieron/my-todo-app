@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+}
+
+.todo-item {
+  padding: 0.5em 1em;
+  margin: 0.2em;
+  margin-bottom: 0.5em;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+  color: #333;
+  font-size: 0.8rem;
+  font-weight: bold;
+  line-height: 15px;
+  text-align: center;
+}
+
+.done {
+  background-color: #00df9a;
+}
